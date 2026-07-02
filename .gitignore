@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.playwright-mcp/
+*.png
+*_reviews_raw.csv
+*_reviews_analyzed.csv
+amazon_sentiment_analysis_*.csv
+search_results_*.html
+smoke_enhanced.png
+/tmp/

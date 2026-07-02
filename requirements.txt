@@ -1,0 +1,18 @@
+# Requirements to RUN the app locally (scraper.py + streamlit_app.py)
+# Install with:  pip install -r requirements.txt
+
+# Web UI & data
+streamlit
+pandas
+plotly
+
+# Scraping
+beautifulsoup4
+tls_client
+
+# Sentiment model inference (used by the sentiment_analyzer module + notebook model)
+transformers
+torch
+
+# Transitive / commonly needed
+numpy

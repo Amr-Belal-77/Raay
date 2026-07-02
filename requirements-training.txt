@@ -1,0 +1,14 @@
+# Requirements to TRAIN the model (arab-training.ipynb)
+# The notebook was written for Colab/Kaggle GPU. Install with:
+#   pip install -r requirements-training.txt
+
+transformers
+datasets
+torch
+accelerate
+scikit-learn
+pandas
+numpy
+matplotlib
+seaborn
+kagglehub
