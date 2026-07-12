@@ -1,18 +1,17 @@
-# Requirements to RUN the app locally (scraper.py + streamlit_app.py)
-# Install with:  pip install -r requirements.txt
+# Runtime dependencies for the default, deployment-safe application.
+# Optional transformer and Stable Diffusion dependencies live in
+# requirements-ai.txt because they are not used by the default heuristic mode.
 
-# Web UI & data
-streamlit
-pandas
-plotly
+# Web UI and data
+streamlit>=1.32,<2
+pandas>=2,<3
+plotly>=5.18,<7
 
-# Scraping
-beautifulsoup4
-tls_client
+# Scraping and image/poster generation
+beautifulsoup4>=4.12,<5
+tls-client==1.0.1
+requests>=2.31,<3
+Pillow>=10,<13
 
-# Sentiment model inference (used by the sentiment_analyzer module + notebook model)
-transformers
-torch
-
-# Transitive / commonly needed
-numpy
+# Image scoring and numerical operations
+numpy>=1.26,<3

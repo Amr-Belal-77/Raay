@@ -1,0 +1,8 @@
+# Optional AI dependencies. Install these in addition to requirements.txt only
+# when USE_HF_MODEL=1 or ENABLE_SD_IMAGE=1 is configured on suitable hardware.
+-r requirements.txt
+
+torch>=2.2,<3
+transformers>=4.40,<6
+diffusers>=0.27,<1
+accelerate>=0.29,<2

@@ -77,7 +77,13 @@ streamlit run streamlit_app.py
 ### Transformer sentiment model
 
 The application uses a fast built-in heuristic by default. Enable the
-pretrained Arabic transformer in Windows CMD with:
+pretrained Arabic transformer after installing the optional AI dependencies:
+
+```bash
+pip install -r requirements-ai.txt
+```
+
+Then enable it in Windows CMD with:
 
 ```cmd
 set USE_HF_MODEL=1
@@ -100,8 +106,8 @@ This feature is disabled by default and requires the optional Stable Diffusion
 dependencies, a compatible NVIDIA GPU, and a Hugging Face account.
 
 ```cmd
-pip install diffusers accelerate
-huggingface-cli login
+pip install -r requirements-ai.txt
+hf auth login
 set ENABLE_SD_IMAGE=1
 set HF_HUB_DISABLE_XET=1
 streamlit run streamlit_app.py
@@ -154,6 +160,19 @@ The notebook is designed primarily for Kaggle or Google Colab GPU runtimes.
 pip install pytest
 python -m pytest
 ```
+
+## Deploying on Streamlit Community Cloud
+
+Create the app from this repository and use `streamlit_app.py` as the entrypoint.
+Choose Python 3.11 in Advanced settings. The default `requirements.txt` keeps
+the deployment lightweight by using the built-in heuristic sentiment backend.
+Do not set `USE_HF_MODEL` or `ENABLE_SD_IMAGE` on a small CPU deployment; those
+features require `requirements-ai.txt` and substantially more memory.
+
+Vercel is not a compatible host for this application because Streamlit requires
+a persistent Python process and WebSocket connections. Use Streamlit Community
+Cloud or another container/Python service instead of importing this repository
+as a Vercel project.
 
 ## Limitations
 
