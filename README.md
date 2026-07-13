@@ -4,6 +4,8 @@ A Streamlit application that searches for products on **Amazon.eg**, collects
 their reviews, classifies Arabic and English sentiment, compares products, and
 exports the results.
 
+**Live app:** [Open Raay on Streamlit](https://raaygit-bcjjkpixmgvmm7p8kescqw.streamlit.app/)
+
 For architecture, configuration, module APIs, data contracts, and
 troubleshooting, see [DOCUMENTATION.md](DOCUMENTATION.md).
 
